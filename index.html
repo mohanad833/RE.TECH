@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RE.TECH للموبايلات والإكسسوارات. تصفّح المنتجات والعروض وخدمات الدفع والتوصيل.">
+<title>RE.TECH | موبايلات وإكسسوارات</title>
+<style>
+:root {
+  color-scheme: dark;
+  --background: #0e090e;
+  --panel: #181019;
+  --line: #553443;
+  --text: #fff7fa;
+  --muted: #d5bcc8;
+  --accent: #12e4fa;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.65 system-ui, sans-serif; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.wrap { width: min(1200px, 92%); margin-inline: auto; }
+header { border-bottom: 1px solid var(--line); }
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px 24px;
+  padding-block: 18px;
+}
+.brand { font-size: 2rem; line-height: 1; font-weight: 900; font-style: italic; text-decoration: none; }
+.brand span { color: var(--accent); }
+.top nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.top nav a { text-decoration: none; font-weight: 700; }
+.top nav a:hover { color: var(--accent); }
+.hero {
+  background:
+    radial-gradient(ellipse at 20% 85%, #a12e55 0%, transparent 57%),
+    linear-gradient(142deg, #220b16 25%, #641b37 46%, #2b0c1b 62%, #140910 85%);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(16px, 4vw, 55px);
+  padding-block: clamp(32px, 6vw, 80px);
+}
+h1 { margin: 0 0 24px; font-size: clamp(2.25rem, 5vw, 4.7rem); line-height: 1.14; }
+.cta {
+  display: inline-block;
+  padding: 11px 26px;
+  border-radius: 30px;
+  color: #071519;
+  background: var(--accent);
+  font-weight: 850;
+  text-decoration: none;
+}
+.cta:hover { background: #91f3ff; }
+.hero img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  border-radius: 18px;
+  background: #1b0b15;
+}
+.hero img[hidden] { display: none; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: 16px 36px;
+  padding: 8px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: #150d15;
+}
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 76px;
+  padding: 9px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+}
+.card:hover { border-color: var(--accent); background: #251522; }
+.card svg {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.section {
+  margin-block: 14px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--panel);
+  scroll-margin-top: 14px;
+}
+.section:target { border-color: var(--accent); }
+.section h2 { margin: 0; }
+.section p { margin: 5px 0 0; color: var(--muted); }
+footer { padding-block: 24px; color: var(--muted); }
+@media (max-width: 720px) {
+  .top, .top nav { justify-content: center; }
+  .top nav { gap: 6px 13px; font-size: .85rem; }
+  .hero-grid { grid-template-columns: 1fr; text-align: center; }
+  .cards { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .card { grid-column: span 2; flex-direction: column; border-color: var(--line); }
+  .card:nth-last-child(-n+2) { grid-column: span 3; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap top">
+    <a class="brand" dir="ltr" href="#top">RE.<span>TECH</span></a>
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#products">المنتجات والأسعار</a>
+      <a href="#offers">العروض</a>
+      <a href="#services">الخدمات</a>
+      <a href="#payment">خدمات الدفع</a>
+      <a href="#delivery">التوصيل للمنزل</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" aria-labelledby="headline">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="headline">موبايلات وإكسسوارات</h1>
+        <a class="cta" href="#sections">تصفّح الأقسام</a>
+      </div>
+      <img id="hero-image" src="https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/article/Apple-iPhone-18-Pro-2up-260909_inline.jpg.large.jpg" alt="صورة Apple لآيفون 18 برو وآيفون 18 برو ماكس باللون العنّابي" width="900" height="600">
+    </div>
+  </section>
+  <div class="wrap">
+    <nav id="sections" class="cards" aria-label="أقسام المحل">
+      <a class="card" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x='6' y='2' width='12' height='20' rx='3'/><path d='M10 5h4m-3 14h2'/></svg><span>المنتجات والأسعار</span></a>
+      <a class="card" href="#offers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M3 12l9-9h8v8l-9 9z'/><circle cx='16' cy='7' r='1'/></svg><span>العروض</span></a>
+      <a class="card" href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M4 14v-2a8 8 0 0 1 16 0v2m0 3c0 3-3 4-7 4'/><rect x='3' y='12' width='4' height='6' rx='2'/><rect x='17' y='12' width='4' height='6' rx='2'/></svg><span>الخدمات</span></a>
+      <a class="card" href="#payment"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x='2' y='5' width='20' height='14' rx='3'/><path d='M2 10h20M6 15h4'/></svg><span>خدمات الدفع</span></a>
+      <a class="card" href="#delivery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M2 5h12v12H9m5-8h4l4 4v4h-3M2 17h3'/><circle cx='7' cy='17' r='2'/><circle cx='17' cy='17' r='2'/></svg><span>التوصيل للمنزل</span></a>
+    </nav>
+    <section id="products" class="section" aria-labelledby="products-title">
+      <h2 id="products-title">المنتجات والأسعار</h2>
+      <p>المنتجات والأسعار هتظهر هنا بعد إضافتها.</p>
+    </section>
+    <section id="offers" class="section" aria-labelledby="offers-title">
+      <h2 id="offers-title">العروض</h2>
+      <p>العروض هتظهر هنا عند إضافتها.</p>
+    </section>
+    <section id="services" class="section" aria-labelledby="services-title">
+      <h2 id="services-title">الخدمات</h2>
+      <p>تفاصيل خدمات المحل هتظهر هنا.</p>
+    </section>
+    <section id="payment" class="section" aria-labelledby="payment-title">
+      <h2 id="payment-title">خدمات الدفع</h2>
+      <p>طرق الدفع هتظهر هنا بعد تحديدها.</p>
+    </section>
+    <section id="delivery" class="section" aria-labelledby="delivery-title">
+      <h2 id="delivery-title">التوصيل للمنزل</h2>
+      <p>مناطق التوصيل ورسومه هتظهر هنا بعد تحديدها.</p>
+    </section>
+  </div>
+</main>
+<footer class="wrap"><bdi>RE.TECH</bdi></footer>
+<script>
+  const heroImage = document.getElementById('hero-image');
+  heroImage.addEventListener('error', () => { heroImage.hidden = true; }, { once: true });
+  if (heroImage.complete && heroImage.naturalWidth === 0) heroImage.hidden = true;
+</script>
+</body>
+</html>
