@@ -55,6 +55,7 @@ footer{padding:22px 0;color:var(--muted)}
  .content-grid{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+#delivery:not(:target) .delivery-details{display:none}
 </style>
 </head>
 <body>
@@ -109,7 +110,10 @@ footer{padding:22px 0;color:var(--muted)}
     </section>
     <section id="delivery" class="section" aria-labelledby="delivery-title">
       <h2 id="delivery-title">التوصيل للمنزل</h2>
-      <p>نوصل مشترياتك لحد باب البيت. اسألنا عن إمكانية التوصيل لمنطقتك والتكلفة قبل الطلب.</p>
+      <div class="delivery-details">
+      <p>استلم مشترياتك لحد باب البيت، واشحن كروت الكهرباء والمياه والغاز عند الباب.</p>
+      <p><strong>داخل الشيخ زايد:</strong> خدمة شحن الكروت عند الباب برسوم، وباقي خدمات التوصيل للمنزل مجانًا.</p>
+      </div>
     </section>
     </div>
   </div>
