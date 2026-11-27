@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="RE.TECH للموبايل والإكسسوارات. تصفّح المنتجات والعروض وخدمات الدفع والتوصيل.">
+<meta name="description" content="محل RE.TECH لبيع الموبايل والإكسسوارات وصيانته، وشحن الرصيد ودفع الفواتير والتوصيل للمنزل.">
 <title>RE.TECH | موبايل وإكسسوارات</title>
 <style>
 :root {
@@ -176,6 +176,15 @@ h1 span { display: block; color: #f6b5cc; }
   .hero img { max-width: 560px; margin-inline: auto; }
   .card { min-height: 88px; font-size: .875rem; }
 }
+.hero-summary {
+  max-width: 32rem;
+  margin: 0 0 22px;
+  color: var(--muted);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+}
+@media (max-width: 720px) {
+  .hero-summary { margin-inline: auto; }
+}
 </style>
 </head>
 <body>
@@ -185,8 +194,8 @@ h1 span { display: block; color: #f6b5cc; }
     <nav aria-label="القائمة الرئيسية">
       <a href="#products">المنتجات والأسعار</a>
       <a href="#offers">العروض</a>
-      <a href="#services">الخدمات</a>
-      <a href="#payment">خدمات الدفع</a>
+      <a href="#services">صيانة الموبايل</a>
+      <a href="#payment">الشحن ودفع الفواتير</a>
       <a href="#delivery">التوصيل للمنزل</a>
     </nav>
   </div>
@@ -196,6 +205,7 @@ h1 span { display: block; color: #f6b5cc; }
     <div class="wrap hero-grid">
       <div>
         <h1 id="headline">موبايل <span>وإكسسوارات</span></h1>
+        <p class="hero-summary">بيع وصيانة الموبايل، شحن رصيد ودفع فواتير، وتوصيل مشترياتك لحد باب البيت.</p>
         <a class="cta" href="#sections">تصفّح الأقسام</a>
       </div>
       <img id="hero-image" src="hero-phone.png" alt="تصوّر لآيفون عنّابي من الأمام والخلف" width="900" height="600">
@@ -205,29 +215,29 @@ h1 span { display: block; color: #f6b5cc; }
     <nav id="sections" class="cards" aria-label="أقسام المحل">
       <a class="card" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x='6' y='2' width='12' height='20' rx='3'/><path d='M10 5h4m-3 14h2'/></svg><span>المنتجات والأسعار</span></a>
       <a class="card" href="#offers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M3 12l9-9h8v8l-9 9z'/><circle cx='16' cy='7' r='1'/></svg><span>العروض</span></a>
-      <a class="card" href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M4 14v-2a8 8 0 0 1 16 0v2m0 3c0 3-3 4-7 4'/><rect x='3' y='12' width='4' height='6' rx='2'/><rect x='17' y='12' width='4' height='6' rx='2'/></svg><span>الخدمات</span></a>
-      <a class="card" href="#payment"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x='2' y='5' width='20' height='14' rx='3'/><path d='M2 10h20M6 15h4'/></svg><span>خدمات الدفع</span></a>
+      <a class="card" href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M4 14v-2a8 8 0 0 1 16 0v2m0 3c0 3-3 4-7 4'/><rect x='3' y='12' width='4' height='6' rx='2'/><rect x='17' y='12' width='4' height='6' rx='2'/></svg><span>صيانة الموبايل</span></a>
+      <a class="card" href="#payment"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x='2' y='5' width='20' height='14' rx='3'/><path d='M2 10h20M6 15h4'/></svg><span>الشحن ودفع الفواتير</span></a>
       <a class="card" href="#delivery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d='M2 5h12v12H9m5-8h4l4 4v4h-3M2 17h3'/><circle cx='7' cy='17' r='2'/><circle cx='17' cy='17' r='2'/></svg><span>التوصيل للمنزل</span></a>
     </nav>
     <section id="products" class="section" aria-labelledby="products-title">
       <h2 id="products-title">المنتجات والأسعار</h2>
-      <p>المنتجات والأسعار هتظهر هنا بعد إضافتها.</p>
+      <p>متخصصين في بيع الموبايل والإكسسوارات. هنعرض الموديلات والأسعار هنا قريبًا.</p>
     </section>
     <section id="offers" class="section" aria-labelledby="offers-title">
       <h2 id="offers-title">العروض</h2>
       <p>العروض هتظهر هنا عند إضافتها.</p>
     </section>
     <section id="services" class="section" aria-labelledby="services-title">
-      <h2 id="services-title">الخدمات</h2>
-      <p>تفاصيل خدمات المحل هتظهر هنا.</p>
+      <h2 id="services-title">صيانة الموبايل</h2>
+      <p>عندك مشكلة في الموبايل؟ جيب الجهاز للمحل عشان نفحصه ونوضح لك خيارات الصيانة.</p>
     </section>
     <section id="payment" class="section" aria-labelledby="payment-title">
-      <h2 id="payment-title">خدمات الدفع</h2>
-      <p>طرق الدفع هتظهر هنا بعد تحديدها.</p>
+      <h2 id="payment-title">شحن الرصيد ودفع الفواتير</h2>
+      <p>اشحن رصيد موبايلك وادفع فواتيرك من المحل.</p>
     </section>
     <section id="delivery" class="section" aria-labelledby="delivery-title">
       <h2 id="delivery-title">التوصيل للمنزل</h2>
-      <p>مناطق التوصيل ورسومه هتظهر هنا بعد تحديدها.</p>
+      <p>نوصل مشترياتك لحد باب البيت. اسألنا عن إمكانية التوصيل لمنطقتك والتكلفة قبل الطلب.</p>
     </section>
   </div>
 </main>
